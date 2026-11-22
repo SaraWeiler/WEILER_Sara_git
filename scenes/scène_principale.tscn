@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://coabgtlwme6lu"]
 
 [node name="MainScene" type="Node2D" unique_id=1284857930]
+
+[node name="Fond_salle_a_manger" type="ColorRect" parent="." unique_id=1320722562]
+offset_right = 1876.0
+offset_bottom = 641.0
+color = Color(0.3019608, 0.63529414, 0.2901961, 1)
