@@ -1,8 +1,28 @@
 [gd_scene format=3 uid="uid://coabgtlwme6lu"]
 
+[ext_resource type="PackedScene" uid="uid://bkusvysuw4plx" path="res://scenes/MainCharacter.tscn" id="1_qcbfk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
+size = Vector2(1228, 35)
+
 [node name="MainScene" type="Node2D" unique_id=1284857930]
 
 [node name="Fond_salle_a_manger" type="ColorRect" parent="." unique_id=1320722562]
 offset_right = 1876.0
 offset_bottom = 641.0
 color = Color(0.3019608, 0.63529414, 0.2901961, 1)
+
+[node name="Sol" type="StaticBody2D" parent="." unique_id=347932604]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sol" unique_id=1204921036]
+position = Vector2(922, 502.5)
+shape = SubResource("RectangleShape2D_yecxc")
+
+[node name="ColorRect" type="ColorRect" parent="Sol" unique_id=617730027]
+offset_left = 306.0
+offset_top = 483.0
+offset_right = 1537.0
+offset_bottom = 521.0
+
+[node name="MainCharacter" parent="." unique_id=1068613255 instance=ExtResource("1_qcbfk")]
+position = Vector2(803, 208)
