@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bkusvysuw4plx"]
 
 [ext_resource type="Texture2D" uid="uid://c5tirh5usch48" path="res://assets/jogging.png" id="1_oyi0b"]
+[ext_resource type="Script" uid="uid://beaplcd4upqfq" path="res://scenes/main_character.gd" id="1_udfat"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
 size = Vector2(260, 215)
 
-[node name="MainCharacter" type="Node2D" unique_id=1459364269]
+[node name="MainCharacter" type="CharacterBody2D" unique_id=1068613255]
+script = ExtResource("1_udfat")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1433194916]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=612429023]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=612429023]
 position = Vector2(3, 5.5)
 shape = SubResource("RectangleShape2D_yecxc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2003248073]
-position = Vector2(3, 13)
+position = Vector2(9, 9)
 scale = Vector2(0.0808284, 0.0808284)
 texture = ExtResource("1_oyi0b")
