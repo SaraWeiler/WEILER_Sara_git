@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bcvtmomd3ermc"]
+
+[ext_resource type="Script" uid="uid://6kgtfmhqrcwo" path="res://scripts/lucien.gd" id="1_ejymu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
+
+[node name="Lucien" type="CharacterBody2D" unique_id=1780899465]
+script = ExtResource("1_ejymu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845457756]
+shape = SubResource("CircleShape2D_yecxc")
+disabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=535598391]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1886103929]
+offset_left = -24.0
+offset_top = -20.0
+offset_right = 26.0
+offset_bottom = 26.0
+color = Color(1, 0.27058825, 1, 1)

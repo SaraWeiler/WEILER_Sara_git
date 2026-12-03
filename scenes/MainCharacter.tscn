@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bkusvysuw4plx"]
 
 [ext_resource type="Texture2D" uid="uid://c5tirh5usch48" path="res://assets/jogging.png" id="1_oyi0b"]
+<<<<<<< Updated upstream
 
 [sub_resource type="GDScript" id="GDScript_oyi0b"]
 script/source = "extends  CharacterBody2D
@@ -24,6 +25,9 @@ func _physics_process(delta):
 	jump()
 	move_and_slide()
 "
+=======
+[ext_resource type="Script" uid="uid://beaplcd4upqfq" path="res://scripts/main_character.gd" id="1_udfat"]
+>>>>>>> Stashed changes
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
 size = Vector2(260, 215)
