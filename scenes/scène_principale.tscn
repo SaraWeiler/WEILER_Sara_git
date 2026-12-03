@@ -5,6 +5,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
 size = Vector2(1228, 35)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14ckw"]
+size = Vector2(55, 554)
+
 [node name="MainScene" type="Node2D" unique_id=1284857930]
 
 [node name="Fond_salle_a_manger" type="ColorRect" parent="." unique_id=1320722562]
@@ -13,6 +16,7 @@ offset_bottom = 641.0
 color = Color(0.3019608, 0.63529414, 0.2901961, 1)
 
 [node name="Sol" type="StaticBody2D" parent="." unique_id=347932604]
+position = Vector2(-340, 58)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Sol" unique_id=1204921036]
 position = Vector2(922, 502.5)
@@ -20,9 +24,45 @@ shape = SubResource("RectangleShape2D_yecxc")
 
 [node name="ColorRect" type="ColorRect" parent="Sol" unique_id=617730027]
 offset_left = 306.0
-offset_top = 483.0
+offset_top = 484.0
 offset_right = 1537.0
-offset_bottom = 521.0
+offset_bottom = 522.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MainCharacter" parent="." unique_id=1068613255 instance=ExtResource("1_qcbfk")]
 position = Vector2(803, 208)
+
+[node name="Mur Gauche" type="StaticBody2D" parent="." unique_id=387968095]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mur Gauche" unique_id=906447769]
+position = Vector2(17.5, 267)
+shape = SubResource("RectangleShape2D_14ckw")
+
+[node name="ColorRect" type="ColorRect" parent="Mur Gauche" unique_id=1722922448]
+offset_right = 40.0
+offset_bottom = 562.0
+
+[node name="Mur droit" type="StaticBody2D" parent="." unique_id=2077105357]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mur droit" unique_id=1636072392]
+position = Vector2(1134.5, 265)
+shape = SubResource("RectangleShape2D_14ckw")
+
+[node name="ColorRect" type="ColorRect" parent="Mur droit" unique_id=1539229315]
+offset_left = 1117.0
+offset_top = -2.0
+offset_right = 1157.0
+offset_bottom = 560.0
+
+[node name="Plafond" type="StaticBody2D" parent="." unique_id=1578435299]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plafond" unique_id=181428673]
+position = Vector2(584, -23.5)
+shape = SubResource("RectangleShape2D_yecxc")
+
+[node name="ColorRect" type="ColorRect" parent="Plafond" unique_id=1174899830]
+offset_left = -32.0
+offset_top = -42.0
+offset_right = 1199.0
+offset_bottom = -4.0
+metadata/_edit_use_anchors_ = true
