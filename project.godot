@@ -52,6 +52,13 @@ jump={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="Player"
+2d_physics/layer_2="Madison"
+2d_physics/layer_3="Lucien"
+2d_physics/layer_4="Walls"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

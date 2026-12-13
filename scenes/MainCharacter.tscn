@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://bkusvysuw4plx"]
+[gd_scene format=3 uid="uid://bkusvysuw4plx"]
 
 [ext_resource type="Texture2D" uid="uid://c5tirh5usch48" path="res://assets/jogging.png" id="1_oyi0b"]
 [ext_resource type="Script" uid="uid://beaplcd4upqfq" path="res://scripts/main_character.gd" id="2_script"]
@@ -7,6 +7,7 @@
 size = Vector2(260, 215)
 
 [node name="MainCharacter" type="CharacterBody2D" unique_id=1068613255]
+collision_mask = 13
 script = ExtResource("2_script")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=612429023]

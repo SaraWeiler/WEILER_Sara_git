@@ -2,16 +2,23 @@
 
 [ext_resource type="Script" uid="uid://dy6h17wlmik1x" path="res://scripts/madison.gd" id="1_8psox"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhjq3"]
+size = Vector2(167, 217)
 
 [node name="Madison" type="CharacterBody2D" unique_id=1127703563]
+collision_layer = 2
+collision_mask = 14
 script = ExtResource("1_8psox")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2029231165]
-offset_right = 129.0
-offset_bottom = 195.0
+offset_left = -61.0
+offset_top = -80.0
+offset_right = 68.0
+offset_bottom = 115.0
 color = Color(0.18039216, 1, 1, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=126664052]
-shape = SubResource("CircleShape2D_yecxc")
-disabled = true
+position = Vector2(5.5, 15.5)
+shape = SubResource("RectangleShape2D_qhjq3")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

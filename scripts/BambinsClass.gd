@@ -1,5 +1,5 @@
 class_name Bambin
-extends Node2D
+extends CharacterBody2D
 
 
 
@@ -42,8 +42,8 @@ var patience: int = 100:
 @export var patience_modifier: float = 1.0
 
 
-var speed: int
-
+var speed: int = 200
+var direction: float = 1.0
 
 @export var time_sec: float = 1.0
 
@@ -69,3 +69,7 @@ func decrease_in_hunger_timer():
 		hunger -=1
 		print ("niveau de faim:", hunger)
 	print("faim épuisée")	 
+
+
+	
+	

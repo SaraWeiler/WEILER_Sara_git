@@ -11,7 +11,7 @@ func jump():
 		velocity.x += walk_speed
 	if Input.is_action_pressed("move_left"):
 		velocity.x -= walk_speed
-
+	
 func _physics_process(delta):
 	var direction = Input.get_axis("move_left", "move_right")
 	velocity.x= direction*400
