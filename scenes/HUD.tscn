@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cvjmyqd5rexdg"]
+
+[ext_resource type="Script" uid="uid://dh2tcfnsp21hw" path="res://scripts/hud.gd" id="1_qpvh6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_14ckw"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yecxc"]
+bg_color = Color(0.08627451, 0.12156863, 0.89411765, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="HUD" type="CanvasLayer" unique_id=1034474363]
+script = ExtResource("1_qpvh6")
+
+[node name="Jauge Patience" type="Label" parent="." unique_id=231316398]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1808619855]
+unique_name_in_owner = true
+offset_left = 35.0
+offset_top = 110.0
+offset_right = 480.0
+offset_bottom = 143.0
+theme_override_styles/background = SubResource("StyleBoxFlat_14ckw")
+theme_override_styles/fill = SubResource("StyleBoxFlat_yecxc")
+value = 100.0
+show_percentage = false

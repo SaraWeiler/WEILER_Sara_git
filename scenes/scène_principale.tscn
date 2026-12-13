@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://ce3cmiog8urh7" path="res://scenes/scène_principale.gd" id="1_dkguc"]
 [ext_resource type="PackedScene" uid="uid://bkusvysuw4plx" path="res://scenes/MainCharacter.tscn" id="1_qcbfk"]
+[ext_resource type="PackedScene" uid="uid://cvjmyqd5rexdg" path="res://scenes/HUD.tscn" id="2_c15vm"]
 [ext_resource type="PackedScene" uid="uid://bsbw6eelkroww" path="res://scenes/madison.tscn" id="3_lc3gk"]
+[ext_resource type="PackedScene" uid="uid://bcvtmomd3ermc" path="res://scenes/Lucien.tscn" id="5_q1g5v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
 size = Vector2(1228, 35)
@@ -13,12 +15,16 @@ size = Vector2(55, 554)
 [node name="MainScene" type="Node2D" unique_id=1284857930]
 script = ExtResource("1_dkguc")
 
+[node name="HUD" parent="." unique_id=1034474363 instance=ExtResource("2_c15vm")]
+unique_name_in_owner = true
+
 [node name="Fond_salle_a_manger" type="ColorRect" parent="." unique_id=1320722562]
 offset_right = 1876.0
 offset_bottom = 641.0
 color = Color(0.3019608, 0.63529414, 0.2901961, 1)
 
 [node name="MainCharacter" parent="." unique_id=1068613255 instance=ExtResource("1_qcbfk")]
+unique_name_in_owner = true
 position = Vector2(803, 208)
 
 [node name="spwan Madison" type="Marker2D" parent="." unique_id=1666426731]
@@ -28,66 +34,71 @@ position = Vector2(196, 473)
 position = Vector2(601, 387)
 
 [node name="Madison" parent="." unique_id=1127703563 instance=ExtResource("3_lc3gk")]
+unique_name_in_owner = true
 position = Vector2(114, 338)
 
-[node name="Node2D" type="Node2D" parent="." unique_id=755372041]
+[node name="Cuisine" type="Node2D" parent="." unique_id=755372041]
 position = Vector2(-340, 58)
 
-[node name="Sol" type="StaticBody2D" parent="Node2D" unique_id=347932604]
+[node name="Sol" type="StaticBody2D" parent="Cuisine" unique_id=347932604]
 collision_layer = 8
 collision_mask = 7
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Sol" unique_id=1204921036]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cuisine/Sol" unique_id=1204921036]
 position = Vector2(922, 502.5)
 shape = SubResource("RectangleShape2D_yecxc")
 
-[node name="ColorRect" type="ColorRect" parent="Node2D/Sol" unique_id=617730027]
+[node name="ColorRect" type="ColorRect" parent="Cuisine/Sol" unique_id=617730027]
 offset_left = 306.0
 offset_top = 484.0
 offset_right = 1537.0
 offset_bottom = 522.0
 metadata/_edit_use_anchors_ = true
 
-[node name="Mur Gauche" type="StaticBody2D" parent="Node2D" unique_id=387968095]
+[node name="Mur Gauche" type="StaticBody2D" parent="Cuisine" unique_id=387968095]
 position = Vector2(340, -58)
 collision_layer = 8
 collision_mask = 7
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Mur Gauche" unique_id=906447769]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cuisine/Mur Gauche" unique_id=906447769]
 position = Vector2(17.5, 267)
 shape = SubResource("RectangleShape2D_14ckw")
 
-[node name="ColorRect" type="ColorRect" parent="Node2D/Mur Gauche" unique_id=1722922448]
+[node name="ColorRect" type="ColorRect" parent="Cuisine/Mur Gauche" unique_id=1722922448]
 offset_right = 40.0
 offset_bottom = 562.0
 
-[node name="Mur droit" type="StaticBody2D" parent="Node2D" unique_id=2077105357]
+[node name="Mur droit" type="StaticBody2D" parent="Cuisine" unique_id=2077105357]
 position = Vector2(340, -58)
 collision_layer = 8
 collision_mask = 7
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Mur droit" unique_id=1636072392]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cuisine/Mur droit" unique_id=1636072392]
 position = Vector2(1134.5, 265)
 shape = SubResource("RectangleShape2D_14ckw")
 
-[node name="ColorRect" type="ColorRect" parent="Node2D/Mur droit" unique_id=1539229315]
+[node name="ColorRect" type="ColorRect" parent="Cuisine/Mur droit" unique_id=1539229315]
 offset_left = 1117.0
 offset_top = -2.0
 offset_right = 1157.0
 offset_bottom = 560.0
 
-[node name="Plafond" type="StaticBody2D" parent="Node2D" unique_id=1578435299]
+[node name="Plafond" type="StaticBody2D" parent="Cuisine" unique_id=1578435299]
 position = Vector2(340, -58)
 collision_layer = 8
 collision_mask = 7
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Plafond" unique_id=181428673]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cuisine/Plafond" unique_id=181428673]
 position = Vector2(584, -23.5)
 shape = SubResource("RectangleShape2D_yecxc")
 
-[node name="ColorRect" type="ColorRect" parent="Node2D/Plafond" unique_id=1174899830]
+[node name="ColorRect" type="ColorRect" parent="Cuisine/Plafond" unique_id=1174899830]
 offset_left = -32.0
 offset_top = -42.0
 offset_right = 1199.0
 offset_bottom = -4.0
 metadata/_edit_use_anchors_ = true
+
+[node name="Lucien" parent="." unique_id=1780899465 instance=ExtResource("5_q1g5v")]
+unique_name_in_owner = true
+position = Vector2(431, 416)
