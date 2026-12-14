@@ -7,8 +7,9 @@ extends Node2D
 @onready var character: CharacterBody2D = %MainCharacter
 
 
-func _ready() -> void:
-	madison.patience_level.connect(HUD)
+
+
+
 
 
 	
