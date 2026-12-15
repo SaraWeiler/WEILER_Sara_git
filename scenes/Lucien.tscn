@@ -21,3 +21,6 @@ offset_top = -20.0
 offset_right = 26.0
 offset_bottom = 26.0
 color = Color(1, 0.27058825, 1, 1)
+
+[node name="Lucien_spawn" type="Marker2D" parent="." unique_id=259343]
+unique_name_in_owner = true
