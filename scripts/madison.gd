@@ -1,7 +1,6 @@
 extends Bambin
 
 
-
 #définir déplacement de gauche à droite dans la pièce
 func _process(_delta: float) -> void:
 	velocity.x = direction*speed
