@@ -4,17 +4,17 @@
 [ext_resource type="Script" uid="uid://beaplcd4upqfq" path="res://scripts/main_character.gd" id="2_script"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
-size = Vector2(260, 215)
+size = Vector2(128, 181)
 
 [node name="MainCharacter" type="CharacterBody2D" unique_id=1068613255]
 collision_mask = 13
 script = ExtResource("2_script")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=612429023]
-position = Vector2(3, 5.5)
+position = Vector2(-2, 22.5)
 shape = SubResource("RectangleShape2D_yecxc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2003248073]
-position = Vector2(9, 9)
-scale = Vector2(0.0808284, 0.0808284)
+position = Vector2(-2.9999962, 11.000004)
+scale = Vector2(0.05819574, 0.05904248)
 texture = ExtResource("1_oyi0b")

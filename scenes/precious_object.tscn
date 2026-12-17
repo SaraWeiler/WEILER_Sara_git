@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://df38blpk4r5ss"]
+
+[ext_resource type="Script" uid="uid://v5f7q0cx0ejb" path="res://scripts/money.gd" id="1_aemsh"]
+[ext_resource type="Texture2D" uid="uid://dexfd8kw856c2" path="res://icon.svg" id="2_mrs44"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
+radius = 78.63841
+
+[node name="Précious_Object" type="Area2D" unique_id=1780923279]
+scale = Vector2(0.5, 0.5)
+collision_layer = 16
+script = ExtResource("1_aemsh")
+item = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=895000484]
+shape = SubResource("CircleShape2D_yecxc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1321970644]
+texture = ExtResource("2_mrs44")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

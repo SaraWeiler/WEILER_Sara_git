@@ -25,12 +25,13 @@ func set_stats_from_item_type():
 			effect_value = 30
 			effect_type = effect_type_array[3]
 
-#définir lieu de spawn
+
 
 func _ready() -> void:
-	item = ItemType.SCREEN
 	set_stats_from_item_type()
-	print("écran: ", effect_type, ", ", effect_value)
-	item = ItemType.FOOD
-	set_stats_from_item_type()
-	print("nourriture: ", effect_type, ", ", effect_value)
+	
+
+	
+	
+
+	

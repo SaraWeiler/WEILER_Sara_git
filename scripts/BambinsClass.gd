@@ -53,31 +53,31 @@ func decrease_in_patience():
 
 	
 func decrease_in_hunger_timer():
-	print(hunger) 
+	#print(hunger) 
 	while hunger >0:
 		await get_tree().create_timer(time_sec).timeout
 		hunger -=1
-		print ("niveau de faim:", hunger)
+		#print ("niveau de faim:", hunger)
 		decrease_in_patience()
-	print("faim épuisée")	 
+	#print("faim épuisée")	 
 
 func decrease_in_entertainment_timer():
-	print(entertainment) 
+	#print(entertainment) 
 	while entertainment >0:
 		await get_tree().create_timer(time_sec).timeout
 		entertainment -=1
-		print ("niveau de divertissement:", entertainment)
+		#print ("niveau de divertissement:", entertainment)
 		decrease_in_patience()
-	print("divertissement épuisé")	 
+	#print("divertissement épuisé")	 
 
 
 func decrease_in_sleep_timer():
-	print(sleep) 
+	#print(sleep) 
 	while sleep >0:
 		await get_tree().create_timer(time_sec).timeout
 		sleep -=1
-		print ("niveau de fatigue:", sleep)
+		#print ("niveau de fatigue:", sleep)
 		decrease_in_patience()
-	print("fatigue épuisée")	
+	#print("fatigue épuisée")	
 	
 	

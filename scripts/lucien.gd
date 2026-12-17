@@ -19,12 +19,7 @@ func _physics_process(delta: float) -> void:
 func Lucien_movement(delta: float):
 	position+= Vector2(3,0)*delta*direction
 	distance_traveled = global_position - lucien_spawn_position
-	
-	print("position actuelle", position.x)
-	print("position initiale", lucien_spawn_position.x)
-	print("distance parcourue",distance_traveled.x)
-	print('direction: ', direction)
-	
+
 	if distance_traveled.x >= 20  and direction==1:
 		direction *=-1.0
 		print("Je fais demi-tour")
