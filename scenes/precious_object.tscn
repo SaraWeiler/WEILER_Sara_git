@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://df38blpk4r5ss"]
 
 [ext_resource type="Script" uid="uid://v5f7q0cx0ejb" path="res://scripts/money.gd" id="1_aemsh"]
-[ext_resource type="Texture2D" uid="uid://dexfd8kw856c2" path="res://icon.svg" id="2_mrs44"]
+[ext_resource type="Texture2D" uid="uid://ducsjina5tc21" path="res://assets/babyklepto_concept_art_montre.png" id="2_aemsh"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
-radius = 78.63841
+radius = 56.0357
 
 [node name="Précious_Object" type="Area2D" unique_id=1780923279]
 scale = Vector2(0.5, 0.5)
@@ -16,6 +16,8 @@ item = 3
 shape = SubResource("CircleShape2D_yecxc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1321970644]
-texture = ExtResource("2_mrs44")
+position = Vector2(9.999992, -6.0000076)
+scale = Vector2(0.5779221, 0.5779221)
+texture = ExtResource("2_aemsh")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

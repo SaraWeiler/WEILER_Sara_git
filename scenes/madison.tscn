@@ -1,24 +1,23 @@
 [gd_scene format=3 uid="uid://bsbw6eelkroww"]
 
 [ext_resource type="Script" uid="uid://dy6h17wlmik1x" path="res://scripts/madison.gd" id="1_8psox"]
+[ext_resource type="Texture2D" uid="uid://d1dxapmjxjkhg" path="res://assets/babyklepto_concept_art_Madison.png" id="2_7io3j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qhjq3"]
-size = Vector2(167, 217)
+size = Vector2(112.5, 173)
 
 [node name="Madison" type="CharacterBody2D" unique_id=1127703563]
 collision_layer = 2
 collision_mask = 14
 script = ExtResource("1_8psox")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=2029231165]
-offset_left = -61.0
-offset_top = -80.0
-offset_right = 68.0
-offset_bottom = 115.0
-color = Color(0.18039216, 1, 1, 1)
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=126664052]
-position = Vector2(5.5, 15.5)
+position = Vector2(-2.25, 5.5)
 shape = SubResource("RectangleShape2D_qhjq3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1654157791]
+position = Vector2(5, -5)
+scale = Vector2(0.23403358, 0.23403357)
+texture = ExtResource("2_7io3j")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]

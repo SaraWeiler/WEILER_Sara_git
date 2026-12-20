@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://bkusvysuw4plx"]
 
-[ext_resource type="Texture2D" uid="uid://c5tirh5usch48" path="res://assets/jogging.png" id="1_oyi0b"]
 [ext_resource type="Script" uid="uid://beaplcd4upqfq" path="res://scripts/main_character.gd" id="2_script"]
+[ext_resource type="Texture2D" uid="uid://k1qwup2gltjl" path="res://assets/babyklepto_concept_Michelle.png" id="2_udfat"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yecxc"]
-size = Vector2(128, 181)
+size = Vector2(128, 279)
 
 [node name="MainCharacter" type="CharacterBody2D" unique_id=1068613255]
 collision_mask = 13
 script = ExtResource("2_script")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=612429023]
-position = Vector2(-2, 22.5)
+position = Vector2(-2, 15.5)
 shape = SubResource("RectangleShape2D_yecxc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2003248073]
-position = Vector2(-2.9999962, 11.000004)
-scale = Vector2(0.05819574, 0.05904248)
-texture = ExtResource("1_oyi0b")
+position = Vector2(7, 18)
+scale = Vector2(0.2497463, 0.2533801)
+texture = ExtResource("2_udfat")

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ce3cmiog8urh7" path="res://scenes/scène_principale.gd" id="1_dkguc"]
 [ext_resource type="PackedScene" uid="uid://bkusvysuw4plx" path="res://scenes/MainCharacter.tscn" id="1_qcbfk"]
 [ext_resource type="PackedScene" uid="uid://cvjmyqd5rexdg" path="res://scenes/HUD.tscn" id="2_c15vm"]
+[ext_resource type="Texture2D" uid="uid://86xcmjcudqjj" path="res://assets/Salon_jeu.png" id="2_xsh47"]
 [ext_resource type="PackedScene" uid="uid://bsbw6eelkroww" path="res://scenes/madison.tscn" id="3_lc3gk"]
 [ext_resource type="PackedScene" uid="uid://bcvtmomd3ermc" path="res://scenes/Lucien.tscn" id="5_q1g5v"]
 [ext_resource type="PackedScene" uid="uid://df38blpk4r5ss" path="res://scenes/precious_object.tscn" id="6_q1g5v"]
@@ -15,32 +16,6 @@ size = Vector2(55, 554)
 
 [node name="MainScene" type="Node2D" unique_id=1284857930]
 script = ExtResource("1_dkguc")
-
-[node name="HUD" parent="." unique_id=1034474363 instance=ExtResource("2_c15vm")]
-unique_name_in_owner = true
-
-[node name="Fond_salle_a_manger" type="ColorRect" parent="." unique_id=1320722562]
-offset_right = 1876.0
-offset_bottom = 641.0
-color = Color(0.3019608, 0.63529414, 0.2901961, 1)
-
-[node name="MainCharacter" parent="." unique_id=1068613255 groups=["Joueur"] instance=ExtResource("1_qcbfk")]
-unique_name_in_owner = true
-position = Vector2(803, 208)
-
-[node name="spwan Madison" type="Marker2D" parent="." unique_id=1666426731]
-position = Vector2(196, 473)
-
-[node name="spwan Lucien" type="Marker2D" parent="." unique_id=1208244994]
-position = Vector2(601, 387)
-
-[node name="Madison" parent="." unique_id=1127703563 instance=ExtResource("3_lc3gk")]
-unique_name_in_owner = true
-position = Vector2(114, 338)
-
-[node name="Lucien" parent="." unique_id=1780899465 instance=ExtResource("5_q1g5v")]
-unique_name_in_owner = true
-position = Vector2(431, 416)
 
 [node name="Cuisine" type="Node2D" parent="." unique_id=755372041]
 position = Vector2(-340, 58)
@@ -103,6 +78,32 @@ offset_top = -42.0
 offset_right = 1199.0
 offset_bottom = -4.0
 metadata/_edit_use_anchors_ = true
+
+[node name="Background_Salon" type="Sprite2D" parent="." unique_id=1277939657]
+position = Vector2(571.8543, 352)
+scale = Vector2(0.4609487, 0.4484375)
+texture = ExtResource("2_xsh47")
+
+[node name="HUD" parent="." unique_id=1034474363 instance=ExtResource("2_c15vm")]
+unique_name_in_owner = true
+
+[node name="MainCharacter" parent="." unique_id=1068613255 groups=["Joueur"] instance=ExtResource("1_qcbfk")]
+unique_name_in_owner = true
+position = Vector2(674, 329)
+
+[node name="spwan Madison" type="Marker2D" parent="." unique_id=1666426731]
+position = Vector2(196, 473)
+
+[node name="spwan Lucien" type="Marker2D" parent="." unique_id=1208244994]
+position = Vector2(601, 387)
+
+[node name="Madison" parent="." unique_id=1127703563 instance=ExtResource("3_lc3gk")]
+unique_name_in_owner = true
+position = Vector2(255, 446)
+
+[node name="Lucien" parent="." unique_id=1780899465 instance=ExtResource("5_q1g5v")]
+unique_name_in_owner = true
+position = Vector2(919, 507)
 
 [node name="Précious_Object" parent="." unique_id=1780923279 instance=ExtResource("6_q1g5v")]
 position = Vector2(1024, 419)

@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://bcvtmomd3ermc"]
 
 [ext_resource type="Script" uid="uid://6kgtfmhqrcwo" path="res://scripts/lucien.gd" id="1_ejymu"]
+[ext_resource type="Texture2D" uid="uid://cfxd8ifdwpuci" path="res://assets/babyklepto_concept_art_Lucien.png" id="2_goywv"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_goywv"]
+size = Vector2(109, 83)
 
 [node name="Lucien" type="CharacterBody2D" unique_id=1780899465]
 collision_layer = 4
@@ -10,17 +12,14 @@ collision_mask = 8
 script = ExtResource("1_ejymu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845457756]
-shape = SubResource("CircleShape2D_yecxc")
+position = Vector2(6.5, -8.5)
+shape = SubResource("RectangleShape2D_goywv")
 disabled = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=535598391]
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1886103929]
-offset_left = -24.0
-offset_top = -20.0
-offset_right = 26.0
-offset_bottom = 26.0
-color = Color(1, 0.27058825, 1, 1)
+position = Vector2(6, -10)
+scale = Vector2(0.193299, 0.193299)
+texture = ExtResource("2_goywv")
 
 [node name="Lucien_spawn" type="Marker2D" parent="." unique_id=259343]
 unique_name_in_owner = true
