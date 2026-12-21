@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cgpwb1emq4c6w"]
+
+[ext_resource type="Script" uid="uid://c0xrlyxo2j1m2" path="res://scenes/spawner.gd" id="1_2vbf6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yecxc"]
+
+[node name="Spawner" type="Node2D" unique_id=1420479528]
+script = ExtResource("1_2vbf6")
+
+[node name="Spawner1" type="Area2D" parent="." unique_id=1028161536]
+position = Vector2(149, 496)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spawner1" unique_id=1485781850]
+shape = SubResource("CircleShape2D_yecxc")
+
+[node name="Spawner2" type="Area2D" parent="." unique_id=1705901991]
+position = Vector2(529, 494)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spawner2" unique_id=352996074]
+shape = SubResource("CircleShape2D_yecxc")
+
+[node name="Spawner3" type="Area2D" parent="." unique_id=1706736963]
+position = Vector2(859, 502)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spawner3" unique_id=220652953]
+shape = SubResource("CircleShape2D_yecxc")
+
+[connection signal="body_entered" from="Spawner1" to="Spawner1" method="_on_body_entered"]
+[connection signal="body_entered" from="Spawner2" to="Spawner2" method="_on_body_entered"]
+[connection signal="body_entered" from="Spawner3" to="Spawner3" method="_on_body_entered"]

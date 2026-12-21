@@ -24,6 +24,10 @@ BambinsClass="*uid://pkanmvmbug3v"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[global_group]
+
+Precious_Object=""
+
 [input]
 
 move_up={

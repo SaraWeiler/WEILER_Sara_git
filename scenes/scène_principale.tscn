@@ -109,4 +109,4 @@ position = Vector2(919, 507)
 position = Vector2(1024, 419)
 
 [node name="Précious_Object2" parent="." unique_id=1145332537 instance=ExtResource("6_q1g5v")]
-position = Vector2(126, 487)
+position = Vector2(126, 450)
